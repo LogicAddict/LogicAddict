@@ -1,8 +1,5 @@
 [![@m_anus's Holopin board](https://holopin.me/m_anus)](https://holopin.io/@m_anus)
-
-# 💫 About Me:
-<br>- 👋 Hi everyone! my name is **Muhammad Anus**<br><br>- 🌱 Currently learning **Blockchain**<br><br>- 💬 Ask me about **C/C++, JS/TS, MERN Stack, React Native, Python, NextJS**<br><br>- 📫 How to reach me **anasafzal779@gmail.com** <p align="center">
-</p><br><br>
+<br><br>
 
 
 # 💻 Tech Stack:
@@ -11,11 +8,5 @@
 ![](https://github-readme-stats.vercel.app/api?username=LogicAddict&theme=slateorange&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=LogicAddict&theme=slateorange&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=LogicAddict&theme=slateorange&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
-
-## 👀 Total Profile Views
-[![](https://visitcount.itsvg.in/api?id=LogicAddict&icon=3&color=8)](https://visitcount.itsvg.in)
 
 ---
